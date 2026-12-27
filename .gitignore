@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.DS_Store
+build/
+res/
+/AndroidManifest.xml
+renders/
+fonts/
+signing/
+*.idsig
+/Exactograph-*.apk
+/demo.html
