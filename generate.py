@@ -21,9 +21,8 @@ PX, PY = 240.0, 240.0
 S_MAP = 1.5
 SS = 3  # 预览与精灵超采样倍数
 
-_LOCAL_FONT = Path("/Users/xiaoli/Documents/字体工程/fonts/GoogleSansFlex-Regular.ttf")
-_REPO_FONT = ROOT / "fonts" / "GoogleSansFlex-Regular.ttf"
-FONT_PATH = os.environ.get("GSF_FONT_PATH") or (str(_REPO_FONT) if _REPO_FONT.exists() or not _LOCAL_FONT.exists() else str(_LOCAL_FONT))
+_REPO_FONT = ROOT / "fonts" / "GoogleSansFlex.ttf"
+FONT_PATH = os.environ.get("GSF_FONT_PATH") or str(_REPO_FONT)
 FONT_INSTANCE = "Regular"
 
 # 配色槽位约定（与同心2 一致，每个 ColorOption 4 个颜色）：

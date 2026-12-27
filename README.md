@@ -21,9 +21,7 @@
 
 环境要求：macOS、Python 3（含 Pillow）、JDK 17+、Android SDK Platform 36 与 Build Tools 36.1.0（脚本默认查找 `~/Library/Android/sdk` 或 `ANDROID_HOME`，以及 Android Studio 自带 JBR）。
 
-字体需要 **Google Sans Flex** 可变字体（`GoogleSansFlex-Regular.ttf`，仓库不附带字体文件）：
-- 放到 `fonts/GoogleSansFlex-Regular.ttf`；或
-- 通过环境变量 `GSF_FONT_PATH` 指定 `.ttf` 绝对路径。
+字体已内置：仓库 `fonts/GoogleSansFlex.ttf` 是 Google Fonts 官方发布的 **Google Sans Flex** 可变字体（SIL Open Font License 1.1，许可文本见 `fonts/OFL.txt`），开箱即可构建。如需替换成自己的字体，可通过环境变量 `GSF_FONT_PATH` 指定 `.ttf` 绝对路径。
 
 构建步骤：
 
@@ -48,4 +46,4 @@ adb install -r build/Exactograph-1.0.apk
 
 ## 许可
 
-MIT License（见 [LICENSE](LICENSE)）。表盘设计灵感来自 Exactograph 官方视觉设计。
+表盘代码以 MIT License 发布（见 [LICENSE](LICENSE)）；`fonts/` 下的字体文件遵循 SIL Open Font License 1.1（见 [fonts/OFL.txt](fonts/OFL.txt)）。表盘设计灵感来自 Exactograph 官方视觉设计。
